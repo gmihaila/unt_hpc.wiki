@@ -11,6 +11,7 @@ Started GitHub repository dedicated to Talon. Here I will keep posting:
  - tutorials with different approach from existing ones for Talon
  - code snippets
  - available material for any future workshops
+ - easy and accessible material that can be used on Talon
 
 <br>
 
