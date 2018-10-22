@@ -2,6 +2,18 @@
 
 <br>
 
+### GitHub for Talon:
+Started GitHub repository dedicated to Talon. Here I will keep posting:
+ - tutorials
+ - toolkits for most popular programming languages (R, python, etc.)
+ - mahcine learning tools with toy example ready to be implemented on Talon
+ - shortcuts, tricks and tips that can speed up work on Talon
+ - tutorials with different approach from existing ones for Talon
+ - code snippets
+ - available material for any future workshops
+
+<br>
+
 ### SSH configuration for Talon:
 Created tutorial on how to setup shortcuts on ssh to easily login on Talon. [here](https://github.com/gmihaila/unt_hpc/tree/master/ssh_configure)
 
@@ -26,3 +38,24 @@ We mostly care about the versions of python that works by default with the lates
 
  - For tensorflow/1.10.1-gpu python/3.6.0 is loaded by default. [WAIT FOR UPDATE]
 
+<br>
+
+### Auto Machine Learning on Talon:
+Provide librari that can automate process of finding best machine larning model for a given data.
+
+[Work in progress]
+
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
