@@ -44,7 +44,7 @@ We mostly care about the versions of python that works by default with the lates
 
 ### Auto Machine Learning on Talon:
 Provide library that can automate process of finding best machine learning model for a given data:
- - Python: installed and tested on Talon TPOT Auto Machine Learning: [Jupiter Notebook](https://github.com/gmihaila/machine_learning_toolbox/blob/master/tpot_auto_ml.ipynb) [.py file](https://github.com/gmihaila/unt_hpc/blob/master/python/machine_learning/tpot_toy_example.py)
+ - Python: installed and tested on Talon TPOT Auto Machine Learning: [Jupiter Notebook](https://github.com/gmihaila/machine_learning_toolbox/blob/master/tpot_auto_ml.ipynb) or [.py file](https://github.com/gmihaila/unt_hpc/blob/master/python/machine_learning/tpot_toy_example.py)
 
 
 
