@@ -46,10 +46,14 @@ We mostly care about the versions of python that works by default with the lates
 Provide library that can automate process of finding best machine learning model for a given data:
  - Python: installed and tested on Talon TPOT Auto Machine Learning: [Jupiter Notebook](https://github.com/gmihaila/machine_learning_toolbox/blob/master/tpot_auto_ml.ipynb) or [.py file](https://github.com/gmihaila/unt_hpc/blob/master/python/machine_learning/tpot_toy_example.py)
 
-
-
-
 <br>
+### Using Keras on GPUs
+When using GPUs on Talon with Keras load the modules in this exact order:
+
+```
+module load tensorflow/1.10.1-gpu keras/2.2.0 python/3.6.0
+```
+
 
 <br>
 
