@@ -34,9 +34,17 @@ Issue discovered & fixed in using pip install with certain versions of python on
 
 We mostly care about the versions of python that works by default with the latest version of tensorflow for GPU and non-GPU.
 
- - For tensorflow/1.10.1 python/3.6.5 is loaded by default. pip install works on both Talon Login1 and Talon Login2.
+ - For tensorflow/1.10.1 python/3.6.5 is loaded by default.
 
- - For tensorflow/1.10.1-gpu python/3.6.0 is loaded by default. [WAIT FOR UPDATE]
+ - For tensorflow/1.10.1-gpu python/3.6.0 is loaded by default.
+
+ - pip install works on both Talon Login1 and Talon Login2 only for python/3.6.0 BUT the libraries remains installed when switching to python/3.6.5. Make sure you run in user mode so the libraries get installed locally:
+
+```
+pip install numpy --user
+
+pip uninstall numpy
+```
 
 <br>
 
