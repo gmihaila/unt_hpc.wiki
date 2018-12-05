@@ -1,53 +1,14 @@
-## Personal contribution:
+## Personal contribution (starting with most recent updates):
 
 <br>
 
-### GitHub for Talon:
-Started GitHub repository dedicated to Talon. Here I will keep posting:
- - tutorials
- - toolkits for most popular programming languages (R, python, etc.)
- - mahcine learning tools with toy example ready to be implemented on Talon
- - shortcuts, tricks and tips that can speed up work on Talon
- - tutorials with different approach from existing ones for Talon
- - code snippets
- - available material for any future workshops
- - easy and accessible material that can be used on Talon
- - re-format current material resources for easy acces and undestanding.
+### Using Keras on GPUs
 
-<br>
+When using GPUs on Talon with Keras load the modules in this exact order:
 
-### SSH configuration for Talon:
-Created tutorial on how to setup shortcuts on ssh to easily login on Talon. [here](https://github.com/gmihaila/unt_hpc/tree/master/ssh_configure)
-
-<br>
-
-### Use screen on Talon:
-Created tutorial on how to use screen on Talon. Very useful when performing experiments where you need a terminal open. [here](https://github.com/gmihaila/unt_hpc/blob/master/use_screen.md)
-
-<br>
-
-### Python support on Talon:
-Checking all python libraries common to Data Science and make sure they are running correctly.
-
-<br>
-
-### Issue discovered & fixed on Talon:
-Issue discovered & fixed in using pip install with certain versions of python on Talon.
-
-We mostly care about the versions of python that works by default with the latest version of tensorflow for GPU and non-GPU.
-
- - For tensorflow/1.10.1 python/3.6.5 is loaded by default. pip install works on both Talon Login1 and Talon Login2.
-
- - For tensorflow/1.10.1-gpu python/3.6.0 is loaded by default. [WAIT FOR UPDATE]
-
-
-
-<br>
-
-### Auto Machine Learning on Talon:
-Provide library that can automate process of finding best machine learning model for a given data:
- - Python: installed and tested on Talon TPOT Auto Machine Learning: [Jupiter Notebook](https://github.com/gmihaila/machine_learning_toolbox/blob/master/tpot_auto_ml.ipynb) or [.py file](https://github.com/gmihaila/unt_hpc/blob/master/python/machine_learning/tpot_toy_example.py)
-
+```
+module load tensorflow/1.10.1-gpu keras/2.2.0 python/3.6.0
+```
 <br>
 
 ### Talon Workshop [november 30, 2018]:
@@ -62,14 +23,49 @@ This workshop is meant to give a general overview of why Neural Networks and Dee
 
 <br>
 
-### Using Keras on GPUs
+### Auto Machine Learning on Talon:
+Provide library that can automate process of finding best machine learning model for a given data:
+ - Python: installed and tested on Talon TPOT Auto Machine Learning: [Jupiter Notebook](https://github.com/gmihaila/machine_learning_toolbox/blob/master/tpot_auto_ml.ipynb) or [.py file](https://github.com/gmihaila/unt_hpc/blob/master/python/machine_learning/tpot_toy_example.py)
 
-When using GPUs on Talon with Keras load the modules in this exact order:
+<br>
 
-```
-module load tensorflow/1.10.1-gpu keras/2.2.0 python/3.6.0
-```
+### Issue discovered & fixed on Talon:
+Issue discovered & fixed in using pip install with certain versions of python on Talon.
 
+We mostly care about the versions of python that works by default with the latest version of tensorflow for GPU and non-GPU.
+
+ - For tensorflow/1.10.1 python/3.6.5 is loaded by default. pip install works on both Talon Login1 and Talon Login2.
+
+ - For tensorflow/1.10.1-gpu python/3.6.0 is loaded by default. [WAIT FOR UPDATE]
+
+<br>
+
+### Python support on Talon:
+Checking all python libraries common to Data Science and make sure they are running correctly.
+
+<br>
+
+### Use screen on Talon:
+Created tutorial on how to use screen on Talon. Very useful when performing experiments where you need a terminal open. [here](https://github.com/gmihaila/unt_hpc/blob/master/use_screen.md)
+
+<br>
+
+### SSH configuration for Talon:
+Created tutorial on how to setup shortcuts on ssh to easily login on Talon. [here](https://github.com/gmihaila/unt_hpc/tree/master/ssh_configure)
+
+<br>
+
+### GitHub for Talon:
+Started GitHub repository dedicated to Talon. Here I will keep posting:
+ - tutorials
+ - toolkits for most popular programming languages (R, python, etc.)
+ - mahcine learning tools with toy example ready to be implemented on Talon
+ - shortcuts, tricks and tips that can speed up work on Talon
+ - tutorials with different approach from existing ones for Talon
+ - code snippets
+ - available material for any future workshops
+ - easy and accessible material that can be used on Talon
+ - re-format current material resources for easy acces and undestanding.
 
 <br>
 
