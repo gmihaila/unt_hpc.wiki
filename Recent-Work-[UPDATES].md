@@ -40,11 +40,25 @@ We mostly care about the versions of python that works by default with the lates
 
  - For tensorflow/1.10.1-gpu python/3.6.0 is loaded by default. [WAIT FOR UPDATE]
 
+
+
 <br>
 
 ### Auto Machine Learning on Talon:
 Provide library that can automate process of finding best machine learning model for a given data:
  - Python: installed and tested on Talon TPOT Auto Machine Learning: [Jupiter Notebook](https://github.com/gmihaila/machine_learning_toolbox/blob/master/tpot_auto_ml.ipynb) or [.py file](https://github.com/gmihaila/unt_hpc/blob/master/python/machine_learning/tpot_toy_example.py)
+
+<br>
+
+### Talon Workshop [november 30, 2018]:
+
+What are Neural Networks, and why everyone is talking about them?
+
+This workshop is meant to give a general overview of why Neural Networks and Deep Learning are getting so much attention and help shed some light on how they work and what applications are possible because of them.
+
+[Presentation](https://gmihaila.github.io/projects/deep_learning_workshop.html#1)
+
+[Code](https://github.com/gmihaila/unt_hpc/blob/master/r/nn_vis.R)
 
 <br>
 
