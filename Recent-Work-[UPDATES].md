@@ -2,6 +2,23 @@
 
 <br>
 
+### Keras model save and load not working [FIX]:
+
+This will not work
+
+```
+model.save("my_model.h5")
+```
+
+You need to specify absolute path:
+
+```
+model.save("/home/user/my_path/my_model.h5")
+```
+
+
+<br>
+
 ### Using Keras on GPUs
 
 When using GPUs on Talon with Keras load the modules in this exact order:
