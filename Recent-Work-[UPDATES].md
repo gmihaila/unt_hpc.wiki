@@ -16,6 +16,14 @@ You need to specify absolute path:
 model.save("/home/user/my_path/my_model.h5")
 ```
 
+To load a saved keras model:
+
+```
+from keras.models import load_model
+
+load_model("/home/user/my_path/my_model.h5")
+```
+
 
 <br>
 
