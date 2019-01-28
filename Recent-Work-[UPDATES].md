@@ -6,13 +6,14 @@
 
 CPU support: it will work with any new versions of python available on Talon (3.6.0, 3.6.5, 3.7.0)
 
-Notebook demo that will run on Talon: [here](https://github.com/gmihaila/machine_learning_toolbox/blob/master/test_mxnet.ipynb)
-
 GPU support:
 
 ```
 UNDER WORK
 ```
+
+Notebook (CPU and GPU) demo that will run on Talon: [here](https://github.com/gmihaila/machine_learning_toolbox/blob/master/test_mxnet.ipynb)
+
 
 <br>
 
