@@ -10,9 +10,8 @@ Notebook demo that will run on Talon: [here](https://github.com/gmihaila/machine
 
 GPU support:
 
-
 ```
-module load python/3.6.0
+UNDER WORK
 ```
 
 <br>
