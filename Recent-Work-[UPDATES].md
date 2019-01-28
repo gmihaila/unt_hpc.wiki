@@ -2,6 +2,21 @@
 
 <br>
 
+### MXNET for Python available on Talon!:
+
+CPU support: it will work with any new versions of python available on Talon (3.6.0, 3.6.5, 3.7.0)
+
+Notebook demo that will run on Talon: [here](https://github.com/gmihaila/machine_learning_toolbox/blob/master/test_mxnet.ipynb)
+
+GPU support:
+
+
+```
+module load python/3.6.0
+```
+
+<br>
+
 ### Keras model save and load not working [FIX]:
 
 This will not work
